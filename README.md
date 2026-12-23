@@ -45,7 +45,7 @@ A drone routing simulation that moves a fleet across a network with limited capa
 ## Education
 
 - **Software engineering training**, 42 Wolfsburg · November 2025 – Present
-- **Medicine**, UMFST, Târgu-Mureș · 2014 – 2020 · Completed 5 of 6 years
+- **Medicine**, UMFST, Târgu-Mureș · 2014 – 2020
 
 ## Languages
 
