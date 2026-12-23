@@ -42,6 +42,18 @@ A multithreaded simulation where coders compete for shared resources, with FIFO 
 
 A drone routing simulation that moves a fleet across a network with limited capacity in as few turns as possible, using Dijkstra and Yen's k-shortest paths.
 
+**[Call Me Maybe](https://github.com/bartokreka/Call-Me-Maybe)** · Python, Pydantic, Qwen3
+
+Function calling with a small local language model, using constrained decoding to produce valid JSON that matches each function's parameters.
+
+**[Push-Swap](https://github.com/bartokreka/Push-Swap)** · C
+
+Sorts integers using two stacks and a limited set of operations, with a radix sort for larger inputs.
+
+**[Libft](https://github.com/bartokreka/Libft)** · C
+
+A static library that reimplements common libc functions and adds string, memory and linked list helpers.
+
 ## Education
 
 - **Software engineering training**, 42 Wolfsburg · November 2025 – Present
