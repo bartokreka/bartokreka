@@ -1,16 +1,52 @@
-## Hi there 👋
+# Réka Bartók
 
-<!--
-**bartokreka/bartokreka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer** · Wolfsburg, Germany · [LinkedIn](https://www.linkedin.com/in/reka-bartok-129451187)
 
-Here are some ideas to get you started:
+Full-stack developer with 6+ years of experience building web applications with Next.js, Vue, Laravel and WordPress. Currently also training in software engineering at 42 Wolfsburg, alongside full-time work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- **Frontend:** JavaScript, TypeScript, React, Next.js, Vue, HTML, CSS, Sass, Tailwind, responsive design, accessibility, multilingual interfaces
+- **Backend:** PHP, Laravel, MySQL, REST APIs, payment integration (Adyen), Node.js (personal projects)
+- **CMS:** WordPress (including headless), Builder.io
+- **Tools:** Git, Bitbucket, Docker, CI/CD, Google Cloud Storage, Jira
+- **At 42:** C, Python, concurrency, graph algorithms
+
+## Experience
+
+### Software Developer, minic studio
+*September 2020 – Present · Full-time, remote*
+
+**European Explorer Ticketing System** · Laravel, Next.js, MySQL, Builder.io
+- Built the login system connecting the Laravel backend and Next.js frontend, as sole developer
+- Built a large part of the Next.js frontend, including a booking funnel widget and custom Builder.io components
+- Set up the Adyen payment provider and helped build the product and coupon code APIs
+- Added new and more complex products to a system that now offers about 50 products in 5 languages, with minimal to no downtime
+
+**Website for a global photography brand** · WordPress, PHP
+- Led a group of three developers and presented features and demos directly to the client
+- Designed and built a back office with drag-and-drop components, so non-technical staff can customize the site themselves
+
+**Web application for a county museum** · Vue, headless WordPress
+- Built the entire frontend, including interactive touchscreen games, accessibility and multilingual support
+- Integrated animal sound recognition and AR-enhanced modules
+- Result: a measured increase in the time visitors spent in the museum
+
+## Projects
+
+**[Codexion](https://github.com/bartokreka/Codexion)** · C, POSIX threads
+
+A multithreaded simulation where coders compete for shared resources, with FIFO and earliest-deadline-first scheduling, deadlock prevention and burnout detection.
+
+**[Fly-In](https://github.com/bartokreka/Fly-In)** · Python, Tkinter
+
+A drone routing simulation that moves a fleet across a network with limited capacity in as few turns as possible, using Dijkstra and Yen's k-shortest paths.
+
+## Education
+
+- **Software engineering training**, 42 Wolfsburg · November 2025 – Present
+- **Medicine**, UMFST, Târgu-Mureș · 2014 – 2020 · Completed 5 of 6 years
+
+## Languages
+
+Hungarian (native) · English (C1) · Romanian (C1) · German (A2)
