@@ -46,6 +46,10 @@ A drone routing simulation that moves a fleet across a network with limited capa
 
 Function calling with a small local language model, using constrained decoding to produce valid JSON that matches each function's parameters.
 
+**[A-Maze-Ing](https://github.com/bartokreka/Maze-Project)** · Python, NumPy
+
+A maze generator and solver, released as an installable package, using depth-first search and Kruskal's algorithm to build mazes and breadth-first search to find the shortest path. Built in a team of two.
+
 **[Push-Swap](https://github.com/bartokreka/Push-Swap)** · C
 
 Sorts integers using two stacks and a limited set of operations, with a radix sort for larger inputs.
