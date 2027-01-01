@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="48" viewBox="0 0 480 48">
+  <style>
+    text { font: 600 24px monospace; fill: #2f81f7; }
+    .reveal { animation: type 4s steps(20) infinite alternate; transform-origin: left; }
+    @keyframes type { 0% { transform: scaleX(0); } 60%, 100% { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { .reveal { animation: none; } }
+  </style>
+  <clipPath id="c"><rect class="reveal" width="290" height="48"/></clipPath>
+  <text x="0" y="32" textLength="288" lengthAdjust="spacingAndGlyphs" clip-path="url(#c)">Full-Stack Developer</text>
+</svg>
