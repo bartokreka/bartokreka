@@ -1,6 +1,8 @@
 # Réka Bartók
 
-**Full-Stack Developer** · Wolfsburg, Germany · [LinkedIn](https://www.linkedin.com/in/reka-bartok-129451187)
+![Full-Stack Developer](./header.svg)
+
+Wolfsburg, Germany · [LinkedIn](https://www.linkedin.com/in/reka-bartok-129451187)
 
 Full-stack developer with 6+ years of experience building web applications with Next.js, Vue, Laravel and WordPress. Currently also training in software engineering at 42 Wolfsburg, alongside full-time work.
 
